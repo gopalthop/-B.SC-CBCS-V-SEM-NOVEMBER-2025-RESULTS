@@ -1,0 +1,147 @@
+/* --- GENERAL STYLES --- */
+body {
+    background-color: #fef9e7;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 10px; /* Reduced padding for mobile */
+    text-align: center;
+}
+
+/* --- HEADER & DATE --- */
+.header {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #000;
+    padding: 0 10px;
+}
+
+.date {
+    text-align: right;
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #000;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- THE TABLE (Login Form) --- */
+table {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border: 1px solid #999;
+    background-color: #fcfcfc;
+}
+
+td {
+    border: 1px solid #999;
+    padding: 8px; /* Slightly more space */
+    text-align: center;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+/* --- LABELS & INPUTS --- */
+.input-label {
+    font-weight: bold;
+    text-align: right;
+    width: 40%; /* Reduced width so input has more room */
+    padding-right: 10px;
+    border-right: none;
+    white-space: nowrap; /* Keeps "Hall Ticket No" on one line if possible */
+}
+
+.input-area {
+    text-align: left;
+    border-left: none;
+    width: 60%;
+}
+
+input[type="text"] {
+    border: 1px solid #a9a9a9;
+    padding: 6px;
+    width: 140px; /* Default width */
+    margin-right: 5px;
+    font-size: 16px; /* CRITICAL: Prevents iPhone zoom on tap */
+}
+
+.submit-btn {
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 14px;
+    padding: 5px 10px;
+}
+
+/* --- FOOTER & ERRORS --- */
+.footer-row {
+    background-color: #f0eee3;
+}
+
+.error-text {
+    color: red;
+    font-weight: bold;
+    font-size: 13px; /* Slightly smaller to fit mobile lines */
+    display: block;
+    line-height: 1.4;
+}
+
+/* --- RESULT PAGE (Poster) --- */
+.greeting-text {
+    font-size: 32px; /* Adjusted for mobile safety */
+    font-weight: 800;
+    color: #d32f2f;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 0px #fff;
+    word-wrap: break-word; /* Prevents long names from breaking layout */
+}
+
+.poster-img {
+    max-width: 100%;
+    height: auto;
+    border: 5px solid #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+/* =========================================
+   MOBILE RESPONSIVE TWEAKS (The Magic)
+   ========================================= */
+@media (max-width: 600px) {
+    /* 1. Allow the table to look okay on small screens */
+    .input-label {
+        font-size: 13px;
+        width: auto;     /* Let width adjust automatically */
+        white-space: normal; /* Allow text to wrap on very small screens */
+    }
+
+    /* 2. Make input field flexy but not too big */
+    .input-area {
+        display: flex;
+        flex-direction: column; /* Stack input and button on super narrow phones */
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    input[type="text"] {
+        width: 90%; /* Fill the cell */
+        max-width: 100%;
+    }
+
+    .submit-btn {
+        font-size: 16px; /* Easier to tap */
+        margin-top: 5px;
+        align-self: flex-start;
+    }
+
+    /* 3. Adjust Header */
+    .header {
+        font-size: 14px;
+    }
+}

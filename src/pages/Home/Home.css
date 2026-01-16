@@ -1,0 +1,79 @@
+/* Background for the whole page */
+.ou-bg {
+  background-color: #fcf8e3; /* The specific beige color */
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 15px; /* Keeps it near the top */
+  box-sizing: border-box;
+}
+
+/* Main Heading */
+.exam-title {
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  color: #000;
+  margin: 0 auto 10px auto; /* Centered with small bottom gap */
+}
+
+/* The Table/Box Container */
+.login-box {
+  width: 98%; /* Fits mostly full width on mobile */
+  max-width: 800px; /* Stops it from getting too big on desktop */
+  margin: 0 auto;
+  border: 1px solid #999; /* The grey border seen in screenshot */
+}
+
+/* Top row (White background) */
+.input-section {
+  background-color: #ffffff;
+  padding: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #ccc;
+
+  /* CRITICAL: This forces the "one line" look */
+  white-space: nowrap;
+}
+
+.label-text {
+  font-weight: bold;
+  font-size: 13px;
+  color: #000;
+}
+
+.ht-input {
+  border: 1px solid #a0a0a0;
+  padding: 2px 4px;
+  width: 140px; /* Fixed width to match screenshot */
+  height: 22px;
+  font-size: 13px;
+}
+
+/* The "Submit" button */
+.submit-text-btn {
+  background: none;
+  border: none;
+  color: red;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+.submit-text-btn:hover {
+  text-decoration: underline;
+}
+
+/* Bottom row (Darker beige background) */
+.warning-section {
+  background-color: #eee8d5;
+  color: red;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+  font-size: 12px;
+  border-top: 1px solid #ccc;
+}
