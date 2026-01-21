@@ -18,7 +18,7 @@ const Home = () => {
   return (
     <div className="ou-bg">
       <div className="content-wrapper">
-        <h3 className="exam-title">B.Sc (CBCS) V Sem Nov-2025 Results</h3>
+        <h3 className="exam-title">B.A (CBCS) V Sem Nov-2025 Results</h3>
 
         <form className="login-box" onSubmit={handleSubmit}>
           {/* Top Row: Input */}
